@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gaurav Shopping Mart</title>
+    <link rel="stylesheet" href="mart.css">
+</head>
+<body onload="checkLogin();updateCartCount()">
+
+<header class="navbar">
+    <div class="logo">Gaurav<span>Mart</span></div>
+    <div>
+        <a href="cart.html" class="cart-btn">
+            🛒 Cart (<span id="cartCount">0</span>)
+        </a>
+        <button onclick="logout()">Logout</button>
+    </div>
+</header>
+
+<section class="products">
+
+<div class="card">
+    <h3>Smart Watch</h3>
+    <p>₹1999</p>
+    <button onclick="addToCart('Smart Watch',1999)">Add to Cart</button>
+</div>
+
+<div class="card">
+    <h3>Headphones</h3>
+    <p>₹1499</p>
+    <button onclick="addToCart('Headphones',1499)">Add to Cart</button>
+</div>
+
+<div class="card">
+    <h3>Shoes</h3>
+    <p>₹2499</p>
+    <button onclick="addToCart('Shoes',2499)">Add to Cart</button>
+</div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
