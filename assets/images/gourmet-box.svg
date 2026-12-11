@@ -1,0 +1,35 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="62%">
+      <stop offset="0%" stop-color="#f9fafb"/>
+      <stop offset="100%" stop-color="#eceff3"/>
+    </radialGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.22"/>
+      <stop offset="70%" stop-color="#0f172a" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+    <defs>
+    <linearGradient id="honey" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbbf24"/><stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+    <linearGradient id="matcha" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10b981"/><stop offset="100%" stop-color="#065f46"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="300" cy="494" rx="205" ry="22" fill="url(#shadow)"/>
+  <!-- Matte Ceramic Coffee Canister -->
+  <rect x="118" y="176" width="146" height="296" rx="24" fill="#1e293b"/>
+  <rect x="128" y="162" width="126" height="22" rx="8" fill="#b45309"/>
+  <rect x="142" y="246" width="98" height="120" rx="8" fill="#f8fafc"/>
+  <circle cx="191" cy="296" r="22" fill="#78350f"/>
+  <!-- Ceremonial Matcha Tin -->
+  <rect x="282" y="276" width="112" height="196" rx="18" fill="url(#matcha)"/>
+  <rect x="286" y="264" width="104" height="18" rx="6" fill="#0f172a"/>
+  <rect x="302" y="330" width="72" height="72" rx="36" fill="#ecfdf5" opacity="0.9"/>
+  <!-- Wildflower Honey Jar -->
+  <rect x="410" y="314" width="94" height="158" rx="22" fill="url(#honey)" stroke="#92400e" stroke-width="2.5"/>
+  <rect x="422" y="294" width="70" height="24" rx="6" fill="#0f172a"/>
+</svg>

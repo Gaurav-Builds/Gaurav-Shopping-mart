@@ -1,0 +1,37 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="62%">
+      <stop offset="0%" stop-color="#f9fafb"/>
+      <stop offset="100%" stop-color="#eceff3"/>
+    </radialGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.22"/>
+      <stop offset="70%" stop-color="#0f172a" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+    <defs>
+    <radialGradient id="glow" cx="50%" cy="20%" r="75%">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#fde68a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbbf24"/><stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="300" cy="494" rx="165" ry="22" fill="url(#shadow)"/>
+  <!-- Warm Light Cone -->
+  <polygon points="222,196 428,196 476,472 174,472" fill="url(#glow)"/>
+  <!-- Heavy Matte Base -->
+  <ellipse cx="220" cy="482" rx="88" ry="18" fill="#0f172a"/>
+  <rect x="150" y="468" width="140" height="16" rx="8" fill="#1e293b"/>
+  <!-- Articulated Stem -->
+  <path d="M210 468 L178 292 L246 176 L418 176" fill="none" stroke="#0f172a" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Brass Joints -->
+  <circle cx="178" cy="292" r="11" fill="url(#brass)"/>
+  <circle cx="246" cy="176" r="11" fill="url(#brass)"/>
+  <!-- Sleek LED Bar Head -->
+  <rect x="242" y="166" width="194" height="22" rx="11" fill="#0f172a"/>
+  <rect x="256" y="182" width="168" height="8" rx="4" fill="#fef08a"/>
+</svg>

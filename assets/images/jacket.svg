@@ -1,0 +1,37 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="62%">
+      <stop offset="0%" stop-color="#f9fafb"/>
+      <stop offset="100%" stop-color="#eceff3"/>
+    </radialGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.22"/>
+      <stop offset="70%" stop-color="#0f172a" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+    <defs>
+    <linearGradient id="olive" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4d5d4e"/><stop offset="60%" stop-color="#374338"/><stop offset="100%" stop-color="#262f27"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="300" cy="510" rx="160" ry="20" fill="url(#shadow)"/>
+  <!-- Sleeves -->
+  <path d="M188 152 L114 218 L92 396 L152 406 L176 266 Z" fill="url(#olive)" stroke="#1f2937" stroke-width="2.5"/>
+  <path d="M412 152 L486 218 L508 396 L448 406 L424 266 Z" fill="url(#olive)" stroke="#1f2937" stroke-width="2.5"/>
+  <!-- Cuffs -->
+  <rect x="92" y="388" width="60" height="24" rx="6" fill="#1e293b"/>
+  <rect x="448" y="388" width="60" height="24" rx="6" fill="#1e293b"/>
+  <!-- Torso -->
+  <path d="M188 148 L244 126 L356 126 L412 148 L434 452 L166 452 Z" fill="url(#olive)" stroke="#1f2937" stroke-width="2.5"/>
+  <!-- Collar & Hem -->
+  <path d="M242 126 Q300 172 358 126 L346 108 Q300 144 254 108 Z" fill="#1e293b"/>
+  <rect x="166" y="438" width="268" height="32" rx="8" fill="#1e293b"/>
+  <!-- Zipper & Pockets -->
+  <line x1="300" y1="154" x2="300" y2="470" stroke="#94a3b8" stroke-width="5" stroke-dasharray="6,4"/>
+  <line x1="210" y1="330" x2="232" y2="392" stroke="#0f172a" stroke-width="6" stroke-linecap="round"/>
+  <line x1="390" y1="330" x2="368" y2="392" stroke="#0f172a" stroke-width="6" stroke-linecap="round"/>
+  <!-- Sleeve Utility Zip Accent -->
+  <rect x="118" y="255" width="26" height="44" rx="4" fill="#262f27" stroke="#f97316" stroke-width="2"/>
+</svg>

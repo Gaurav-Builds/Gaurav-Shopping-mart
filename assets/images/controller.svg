@@ -1,0 +1,37 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="62%">
+      <stop offset="0%" stop-color="#f9fafb"/>
+      <stop offset="100%" stop-color="#eceff3"/>
+    </radialGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.22"/>
+      <stop offset="70%" stop-color="#0f172a" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+    <defs>
+    <linearGradient id="padWhite" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/><stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="300" cy="458" rx="190" ry="24" fill="url(#shadow)"/>
+  <!-- Grips & Main Body -->
+  <path d="M175 215 C140 215 110 255 96 325 C84 385 104 425 142 425 C172 425 190 385 212 350 L388 350 C410 385 428 425 458 425 C496 425 516 385 504 325 C490 255 460 215 425 215 Z" fill="url(#padWhite)" stroke="#94a3b8" stroke-width="3"/>
+  <!-- Center Obsidian Touchpad -->
+  <path d="M225 215 L375 215 L360 302 L240 302 Z" fill="#0f172a"/>
+  <path d="M229 218 L242 299 M371 218 L358 299" stroke="#3b82f6" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- D-Pad -->
+  <rect x="150" y="268" width="52" height="16" rx="4" fill="#1e293b"/>
+  <rect x="168" y="250" width="16" height="52" rx="4" fill="#1e293b"/>
+  <!-- Action Buttons -->
+  <circle cx="424" cy="252" r="10" fill="#1e293b"/><circle cx="424" cy="296" r="10" fill="#1e293b"/>
+  <circle cx="402" cy="274" r="10" fill="#1e293b"/><circle cx="446" cy="274" r="10" fill="#1e293b"/>
+  <circle cx="424" cy="252" r="4" fill="#38bdf8"/><circle cx="446" cy="274" r="4" fill="#f97316"/>
+  <!-- Analog Sticks with Blue Accent Rings -->
+  <circle cx="236" cy="332" r="26" fill="#0f172a" stroke="#3b82f6" stroke-width="3.5"/>
+  <circle cx="236" cy="332" r="16" fill="#334155"/>
+  <circle cx="364" cy="332" r="26" fill="#0f172a" stroke="#3b82f6" stroke-width="3.5"/>
+  <circle cx="364" cy="332" r="16" fill="#334155"/>
+</svg>

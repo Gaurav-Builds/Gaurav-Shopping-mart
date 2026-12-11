@@ -1,0 +1,35 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="62%">
+      <stop offset="0%" stop-color="#f9fafb"/>
+      <stop offset="100%" stop-color="#eceff3"/>
+    </radialGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.22"/>
+      <stop offset="70%" stop-color="#0f172a" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+    <defs>
+    <linearGradient id="lid" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e2e8f0"/><stop offset="50%" stop-color="#cbd5e1"/><stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="oled" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/><stop offset="35%" stop-color="#1e3a8a"/><stop offset="70%" stop-color="#4f46e5"/><stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="300" cy="462" rx="225" ry="26" fill="url(#shadow)"/>
+  <!-- Screen Lid -->
+  <rect x="116" y="128" width="368" height="240" rx="18" fill="#0f172a" stroke="#cbd5e1" stroke-width="5"/>
+  <rect x="128" y="140" width="344" height="214" rx="10" fill="url(#oled)"/>
+  <circle cx="300" cy="134" r="3" fill="#475569"/>
+  <!-- Abstract OLED curves -->
+  <path d="M128 295 Q230 205 335 265 T472 210 L472 354 L128 354 Z" fill="#ffffff" opacity="0.12"/>
+  <circle cx="385" cy="198" r="48" fill="#f97316" opacity="0.3"/>
+  <!-- Base deck -->
+  <polygon points="108,368 492,368 538,442 62,442" fill="url(#lid)" stroke="#94a3b8" stroke-width="2"/>
+  <rect x="62" y="440" width="476" height="12" rx="6" fill="#64748b"/>
+  <polygon points="148,380 452,380 468,410 132,410" fill="#1e293b" opacity="0.82"/>
+  <rect x="255" y="416" width="90" height="19" rx="4" fill="#94a3b8" opacity="0.6"/>
+</svg>

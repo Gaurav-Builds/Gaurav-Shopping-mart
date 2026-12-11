@@ -1,0 +1,28 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="62%">
+      <stop offset="0%" stop-color="#f9fafb"/>
+      <stop offset="100%" stop-color="#eceff3"/>
+    </radialGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.22"/>
+      <stop offset="70%" stop-color="#0f172a" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+    <ellipse cx="300" cy="492" rx="185" ry="22" fill="url(#shadow)"/>
+  <!-- Book 1 (Midnight Blue) -->
+  <rect x="144" y="148" width="96" height="328" rx="8" fill="#1e3a8a" stroke="#0f172a" stroke-width="2.5"/>
+  <rect x="158" y="184" width="68" height="8" rx="3" fill="#fbbf24"/>
+  <rect x="166" y="210" width="52" height="6" rx="3" fill="#93c5fd"/>
+  <!-- Book 2 (Warm Coral) -->
+  <rect x="246" y="128" width="104" height="348" rx="8" fill="#ea580c" stroke="#9a3412" stroke-width="2.5"/>
+  <circle cx="298" cy="240" r="26" fill="#ffffff" opacity="0.9"/>
+  <rect x="266" y="396" width="64" height="6" rx="3" fill="#fed7aa"/>
+  <!-- Book 3 (Obsidian Slate) -->
+  <rect x="356" y="158" width="100" height="318" rx="8" fill="#0f172a" stroke="#334155" stroke-width="2.5"/>
+  <rect x="376" y="200" width="60" height="60" rx="6" fill="#38bdf8" opacity="0.85"/>
+  <!-- Collector Slipcase Base -->
+  <rect x="132" y="458" width="336" height="24" rx="6" fill="#cbd5e1" stroke="#94a3b8" stroke-width="2"/>
+</svg>

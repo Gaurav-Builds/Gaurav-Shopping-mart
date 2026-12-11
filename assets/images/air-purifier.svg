@@ -1,0 +1,38 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="62%">
+      <stop offset="0%" stop-color="#f9fafb"/>
+      <stop offset="100%" stop-color="#eceff3"/>
+    </radialGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.22"/>
+      <stop offset="70%" stop-color="#0f172a" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+    <defs>
+    <linearGradient id="pureWhite" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e2e8f0"/><stop offset="40%" stop-color="#ffffff"/><stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="300" cy="508" rx="150" ry="22" fill="url(#shadow)"/>
+  <!-- Main Tower -->
+  <rect x="184" y="112" width="232" height="384" rx="42" fill="url(#pureWhite)" stroke="#cbd5e1" stroke-width="3"/>
+  <!-- Top Air Exhaust Grille -->
+  <ellipse cx="300" cy="134" rx="92" ry="18" fill="#1e293b"/>
+  <!-- OLED AQI Display -->
+  <circle cx="300" cy="224" r="40" fill="#0f172a" stroke="#10b981" stroke-width="4"/>
+  <text x="300" y="232" fill="#34d399" font-family="sans-serif" font-size="26" font-weight="800" text-anchor="middle">12</text>
+  <text x="300" y="248" fill="#94a3b8" font-family="sans-serif" font-size="10" font-weight="600" text-anchor="middle">AQI</text>
+  <!-- 360 Intake Perforations -->
+  <g fill="#475569" opacity="0.55">
+    <rect x="212" y="310" width="176" height="8" rx="4"/>
+    <rect x="212" y="332" width="176" height="8" rx="4"/>
+    <rect x="212" y="354" width="176" height="8" rx="4"/>
+    <rect x="212" y="376" width="176" height="8" rx="4"/>
+    <rect x="212" y="398" width="176" height="8" rx="4"/>
+    <rect x="212" y="420" width="176" height="8" rx="4"/>
+    <rect x="212" y="442" width="176" height="8" rx="4"/>
+  </g>
+</svg>
