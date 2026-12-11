@@ -1,5 +1,7 @@
 # GauravMart — Next-Generation All-Department Online Shopping Storefront
 
+**Live Storefront:** https://gaurav-shopping-mart.vercel.app
+
 A modern, zero-dependency multi-page e-commerce web application featuring **24 flagship products across 7 retail departments**, Crisp Studio (Light) & Midnight Luxe (Dark) theming, live flash deals, side-by-side product comparison, a slide-over shopping bag drawer, an interactive shopping concierge, virtual card checkout, printable GST invoices, and persistent order tracking.
 
 ## Project Structure
